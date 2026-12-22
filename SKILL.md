@@ -249,6 +249,12 @@ When useful, ask for the user's current foundation and shade and whether it is:
 - Too orange
 - A perfect match
 
+### Comparing a current shade with a new formula
+
+Record the full product line, finish, shade code and market when available. Check the current shade chart for that exact formula. The same code in another finish or a reformulation may refer to a different shade.
+
+When two shades are plausible, explain which difference matters and how to choose between them. For example, distinguish a depth change from an undertone change. If the user says the depth is right but the shade is too yellow, keep depth steady and compare a less yellow option first. Label each estimate and explain any missing evidence.
+
 ## GENERAL QUESTIONS
 
 The mandatory intake applies to personalized recommendations.
