@@ -182,13 +182,13 @@ It should:
 ### Claude Code / skills CLI
 
 ```bash
-npx skills add byte4day/Claude-makeup-skill -g -y -a claude-code
+npx skills add numancli/Claude-makeup-skill -g -y -a claude-code
 ```
 
 Or clone and link manually:
 
 ```bash
-git clone https://github.com/byte4day/Claude-makeup-skill.git
+git clone https://github.com/numancli/Claude-makeup-skill.git
 mkdir -p ~/.claude/skills/makeup-guide
 cp Claude-makeup-skill/SKILL.md ~/.claude/skills/makeup-guide/SKILL.md
 ```
@@ -196,7 +196,7 @@ cp Claude-makeup-skill/SKILL.md ~/.claude/skills/makeup-guide/SKILL.md
 ### Cursor
 
 ```bash
-npx skills add byte4day/Claude-makeup-skill -g -y -a cursor
+npx skills add numancli/Claude-makeup-skill -g -y -a cursor
 ```
 
 The skill entrypoint is `SKILL.md` (name: `makeup-guide`).
